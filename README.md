@@ -1,2 +1,2 @@
-# Computer-Vision-Learning-YOLO-OpenCV
-A hands-on learning repository for Computer Vision using YOLO and OpenCV. Covers object detection, image processing, and real-world applications with practical projects and experiments.
+# Computer-Vision-Learning-Python
+A hands-on learning repository focused on Computer Vision using Python, NumPy, and OpenCV. Covers image preprocessing, image enhancement, image transformations, feature extraction, and object detection using YOLO, with practical implementations and experiments.
